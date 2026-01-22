@@ -1,0 +1,158 @@
+/* 기본 배경 및 글꼴 설정 */
+body {
+    background-color: #f0f2f5;
+    font-family: 'Pretendard', 'Apple SD Gothic Neo', sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    margin: 0;
+    color: #333;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 480px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 22px;
+    color: #1a1a1a;
+    margin-bottom: 25px;
+}
+
+/* 입력 폼 전체 레이아웃 */
+.input-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* 라벨 - 입력창 - 버튼을 한 줄로 정렬 */
+.input-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.input-row label {
+    width: 50px;
+    font-weight: bold;
+    color: #555;
+    font-size: 14px;
+}
+
+/* 입력창과 버튼을 감싸는 박스 */
+.input-with-btn {
+    flex: 1;
+    display: flex;
+    align-items: stretch;
+}
+
+/* 입력창 & 드롭다운 공통 스타일 */
+.input-with-btn input, 
+.input-with-btn select {
+    flex: 1;
+    height: 38px;
+    padding: 0 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px 0 0 6px; /* 왼쪽만 둥글게 */
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+/* 'What' 입력창이 직접 입력일 때의 스타일 대응 */
+#input-what {
+    border-radius: 6px 0 0 6px !important;
+    border-right: none !important;
+}
+
+/* 시간(현재) & 모드(직접) 버튼 */
+.btn-time, .btn-toggle {
+    width: 55px;
+    background-color: #6c757d;
+    color: white;
+    border: 1px solid #6c757d;
+    border-radius: 0 6px 6px 0; /* 오른쪽만 둥글게 */
+    cursor: pointer;
+    font-size: 12px;
+    transition: background 0.2s;
+}
+
+.btn-time:hover, .btn-toggle:hover {
+    background-color: #5a6268;
+}
+
+/* 하단 주요 실행 버튼들 */
+.action-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.btn-primary {
+    height: 45px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.btn-primary:hover { background-color: #0056b3; }
+
+.btn-excel {
+    height: 45px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.btn-excel:hover { background-color: #218838; }
+
+/* 리스트 스타일 (기록된 목록) */
+#do-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+    border-top: 2px solid #eee;
+}
+
+#do-list li {
+    padding: 12px 5px;
+    border-bottom: 1px solid #f0f0f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+
+.log-info {
+    flex: 1;
+    line-height: 1.5;
+}
+
+.delete-btn {
+    background-color: #ff4d4f;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.delete-btn:hover { background-color: #ff7875; }

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>내 인생 기록부</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>나의 하루 일과 기록</h1>
+        
+        <div class="input-form">
+            <div class="input-row">
+                <label>When</label>
+                <div class="input-with-btn">
+                    <input type="text" id="input-when" placeholder="09:00">
+                    <button class="btn-time" onclick="setCurrentTime('input-when')">현재</button>
+                </div>
+            </div>
+
+            <div class="input-row">
+                <label>What</label>
+                <div class="input-with-btn">
+                    <select id="select-what">
+                        </select>
+                    <input type="text" id="input-what" placeholder="무엇을 하셨나요?" style="display: none;">
+                    <button id="toggle-btn" class="btn-toggle" onclick="toggleInputMode()">직접</button>
+                </div>
+            </div>
+
+            <div class="input-row">
+                <label>Till</label>
+                <div class="input-with-btn">
+                    <input type="text" id="input-till" placeholder="10:30">
+                    <button class="btn-time" onclick="setCurrentTime('input-till')">현재</button>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button id="add-btn" class="btn-primary" onclick="addLog()">기록하기</button>
+                <button class="btn-excel" onclick="exportToExcel()">엑셀로 저장하기</button>
+            </div>
+        </div>
+        
+        <ul id="do-list"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
